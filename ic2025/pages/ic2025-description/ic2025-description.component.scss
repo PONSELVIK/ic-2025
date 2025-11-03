@@ -1,0 +1,214 @@
+@import '../../../plan-core/styles/ic2025-style/ic2025-variables';
+
+.quiz-promo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  transform: translateY(20px);
+  animation: fadeInUp 1.5s ease forwards;
+  opacity: 0;
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-section {
+    min-height: 500px; // ensures equal height visual balance
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  h2 {
+    font-weight: 800;
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 1.2rem;
+  }
+
+  .quiz-description {
+    font-weight: 400;
+    font-size: 27px;
+    // line-height: 1.6;
+    // margin-bottom: 1.5rem;
+  }
+
+  .win-text {
+    color: $primary;
+    font-weight: bold;
+    font-size: 27px;
+  }
+
+  .key_title {
+    font-size: 30px;
+    font-weight: normal;
+    padding: 7px 5px 0px;
+  }
+
+  .quiz-details {
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .detail-box {
+    border: 2px solid #ff6600;
+    border-radius: 25px;
+    padding: 0 0 12px 0;
+    text-align: center;
+    height: 100%;
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    .price-header {
+      font-weight: normal;
+      font-size: 22px;
+    }
+
+    small {
+      font-size: 0.8rem;
+      color: #555;
+    }
+
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  .border-orange {
+    border: 2px solid #ff6b00;
+    border-radius: 12px;
+    text-align: center;
+    background: #fff;
+    overflow: hidden;
+    padding: 0;
+    height: 100%;
+  }
+
+  small {
+    display: block;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #000;
+    border-bottom: 1px solid #ff6b00;
+    padding: 6px 0;
+  }
+
+  .prize-box {
+    text-align: center;
+    margin: 0;
+    padding: 0.5rem 0;
+  }
+
+  .prize-box h4 {
+    color: #000;
+    margin: 0.2rem 0;
+  }
+
+  .badge {
+    font-size: 0.85rem;
+    border-radius: 0;
+  }
+
+  .bg-primary {
+    background-color: #3061a2 !important;
+  }
+
+
+  .trophy-img {
+    width: 100%;
+    height: 36vh;
+    max-width: 500px;
+    object-fit: contain;
+    object-position: bottom;
+    margin: 0 auto;
+    display: block;
+    position: relative;
+    will-change: transform, box-shadow;
+    transition: box-shadow 0.3s ease;
+  }
+
+
+  @media (max-width: 768px) {
+    h2 {
+      font-size: 1.8rem;
+      text-align: center;
+    }
+
+    p {
+      font-size: 1rem;
+      text-align: center;
+    }
+
+    .trophy-img {
+      margin-top: 20px;
+    }
+  }
+}
+
+
+.prize-details {
+
+  h5 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  .prize-card {
+    border-right: 2px solid $primary;
+    padding: 0 10px;
+    text-align: start;
+    position: relative;
+
+    &:last-child {
+      // border-right: none;
+    }
+
+
+
+    .ribbon {
+      display: inline-block;
+      background-color: #3061a2;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 500;
+      padding: 4px 16px;
+      clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
+      margin-bottom: 10px;
+    }
+
+    .note {
+      display: block;
+      font-weight: 400;
+      font-size: 17px;
+      margin: auto 2px;
+    }
+  }
+
+
+  // Responsive adjustments
+  @media (max-width: 767.98px) {
+    .prize-card {
+      border-right: none;
+      border-bottom: 2px solid #e0e0e0;
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .amount {
+      font-size: 24px;
+    }
+  }
+}
+
+.rupee {
+  font-family: 'RupeeSymbol', sans-serif;
+  font-size: inherit;
+  // line-height: 1;
+}

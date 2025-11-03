@@ -1,0 +1,58 @@
+@import '../../../plan-core/styles/ic2025-style/ic2025-variables';
+
+.thumb,
+.terms-list li,
+.phone_bottom {
+  will-change: transform, opacity;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  transform: translateY(20px);
+  animation: fadeInUp 1.5s ease forwards;
+  opacity: 0;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.col-lg-2-4 {
+  flex: 0 0 auto;
+  width: 20%; // 100 / 5
+}
+
+@media (max-width: 992px) {
+  .col-lg-2-4 {
+    width: 33.333%; // 3 per row on tablet
+  }
+}
+
+@media (max-width: 768px) {
+  .col-lg-2-4 {
+    width: 50%; // 2 per row on mobile
+  }
+}
+
+
+.terms-list {
+  padding-left: 1rem;
+  list-style-type: disc;
+  line-height: 1.8;
+
+  li {
+    font-size: 17px;
+    font-weight: 500;
+  }
+}
+
+.phone_bottom {
+  background-color: $success;
+  color: white;
+}

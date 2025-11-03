@@ -1,0 +1,165 @@
+@import '../../../plan-core/styles/ic2025-style/ic2025-variables';
+
+.quiz-section {
+  max-width: 1200px;
+  // margin: 0 auto;
+
+  .ambedkar-img {
+    max-height: 460px; // reduce height but keep proportions
+    width: 100%;
+    object-fit: contain;
+    margin: 0 auto;
+    display: block;
+  }
+
+  // .fs-30 {
+  //   font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  // }
+
+  .quiz-logo {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+
+  }
+
+  @media (max-width: 768px) {
+    .quiz-logo {
+      max-width: 250px;
+      margin-top: 1em;
+    }
+
+    .ambedkar-img {
+      max-height: 250px;
+    }
+  }
+
+  .text-orange {
+    color: $secondary;
+    letter-spacing: 0.3px;
+  }
+
+  .text-lighter {
+    color: $tertiary;
+    letter-spacing: 0.2px;
+  }
+
+  .text-green {
+    letter-spacing: 0.95px;
+    color: $success;
+  }
+
+  ul {
+    margin-left: 1rem;
+
+    li {
+      font-weight: 500;
+    }
+  }
+
+
+
+
+
+  .prize-box {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+
+    .left-box {
+      background-color: $primary;
+      color: #fff;
+      flex: 1 1 430px;
+      padding: 1rem;
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.4rem;
+      letter-spacing: 0.5px;
+    }
+
+    .right-box {
+      flex: 1 1 300px;
+      background-color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .prize-img {
+      flex: 1 1 300px;
+      max-height: 100px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    @media (max-width: 767.98px) {
+      .left-box {
+        font-size: 1.2rem;
+        padding: 0.8rem;
+      }
+
+      .prize-img {
+        max-height: 60px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .left-box {
+        font-size: 1.6rem;
+      }
+
+      .prize-img {
+        max-height: 120px;
+      }
+    }
+  }
+
+}
+
+.btn {
+  position: relative;
+  overflow: hidden;
+  border-radius: 50px;
+  padding: 0.6rem 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: transform 0.3s ease;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: all 0.6s ease;
+}
+
+.btn:hover::after {
+  left: 100%;
+}
+
+.btn-register {
+  background-color: $primary;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 1px;
+}
+
+.btn-enquire {
+  background-color: $success;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 1px;
+
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
